@@ -17,6 +17,12 @@ final class Util {
 
     static boolean ok(MinecraftServer s, CommandSourceStack src, String cmd) {
         try {
+            // No 1.21.1, /function nao roda com dispatcher.execute: precisa passar pelo executor do jogo.
+            if (cmd.startsWith("function ") || cmd.contains(" run function ")) {
+                ChampionsMod.LOG.info("Executando funcao: {}", cmd);
+                s.getCommands().performPrefixedCommand(src, cmd);
+                return true;
+            }
             s.getCommands().getDispatcher().execute(cmd, src);
             return true;
         } catch (Exception e) {
