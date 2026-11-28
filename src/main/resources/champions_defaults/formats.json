@@ -1,0 +1,144 @@
+{
+ "formats": [
+  {
+   "id": "gen_9_ou",
+   "name": "Gen 9 OU",
+   "rules": "Pokémon de UU, RU, NU, PU e ZU também podem entrar; Pokémon banidos para Ubers e banimentos específicos de OU não podem.",
+   "species": []
+  },
+  {
+   "id": "gen_9_ubers",
+   "name": "Gen 9 Ubers",
+   "rules": "Pokémon permitidos em Ubers; restrições próprias do formato. Não é simplesmente 'todos': há banimentos específicos.",
+   "species": []
+  },
+  {
+   "id": "gen_9_uu",
+   "name": "Gen 9 UU",
+   "rules": "Não pode usar Pokémon de OU/Ubers nem Pokémon da banlist UUBL; Pokémon de RU, NU, PU e ZU podem entrar se não estiverem banidos em UU.",
+   "species": []
+  },
+  {
+   "id": "gen_9_ru",
+   "name": "Gen 9 RU",
+   "rules": "Não pode usar Pokémon das tiers superiores nem da banlist RUBL; Pokémon de NU, PU e ZU podem entrar se não estiverem banidos.",
+   "species": []
+  },
+  {
+   "id": "gen_9_nu",
+   "name": "Gen 9 NU",
+   "rules": "Não pode usar Pokémon de tiers superiores nem da banlist NUBL; Pokémon de PU/ZU podem entrar se não estiverem banidos.",
+   "species": []
+  },
+  {
+   "id": "gen_9_pu",
+   "name": "Gen 9 PU",
+   "rules": "Não pode usar Pokémon das tiers superiores nem da banlist PUBL; Pokémon de ZU podem entrar se não estiverem banidos.",
+   "species": []
+  },
+  {
+   "id": "gen_9_zu",
+   "name": "Gen 9 ZU",
+   "rules": "Pokémon não usados o suficiente nas tiers acima; respeita a banlist própria de ZU e as restrições do formato.",
+   "species": []
+  },
+  {
+   "id": "gen_9_lc",
+   "name": "Gen 9 LC",
+   "rules": "Apenas Pokémon no primeiro estágio evolutivo que possam evoluir; normalmente nível 5. Há banlist própria.",
+   "species": []
+  },
+  {
+   "id": "gen_9_monotype",
+   "name": "Gen 9 Monotype",
+   "rules": "Todos os Pokémon do time precisam compartilhar pelo menos um tipo; banimentos próprios do formato.",
+   "species": []
+  },
+  {
+   "id": "national_dex",
+   "name": "National Dex",
+   "rules": "Permite Pokémon e mecânicas de gerações anteriores conforme a National Dex; respeita banlist própria. Não equivale ao OU padrão.",
+   "species": []
+  },
+  {
+   "id": "anything_goes_ag",
+   "name": "Anything Goes (AG)",
+   "rules": "Formato extremamente permissivo, mas ainda sujeito às regras técnicas do jogo/servidor e às restrições específicas listadas na página.",
+   "species": []
+  },
+  {
+   "id": "gen_9_doubles_ou",
+   "name": "Gen 9 Doubles OU",
+   "rules": "Pokémon de qualquer tier de Singles podem ser usados, exceto os presentes na banlist específica de Doubles OU.",
+   "species": []
+  },
+  {
+   "id": "doubles_uu",
+   "name": "Doubles UU",
+   "rules": "Segue a lógica de tier de Doubles: Pokémon das tiers superiores de Doubles e banlist própria não entram; conferir lista atual.",
+   "species": []
+  },
+  {
+   "id": "doubles_ubers",
+   "name": "Doubles Ubers",
+   "rules": "Formato de duplas com Pokémon permitidos pela lista de Doubles Ubers; possui banlist própria.",
+   "species": []
+  },
+  {
+   "id": "vgc_2026_regulation_m-c",
+   "name": "VGC 2026 Regulation M-C",
+   "rules": "Somente Pokémon disponíveis no regulamento e no jogo compatível; espécies restritas/permitidas seguem o documento oficial da Regulation M-C.",
+   "species": []
+  },
+  {
+   "id": "vgc_2026_regulation_m-c_bo3",
+   "name": "VGC 2026 Regulation M-C Bo3",
+   "rules": "Mesmas regras de elegibilidade da Regulation M-C; formato de série melhor de três.",
+   "species": []
+  },
+  {
+   "id": "pokémon_champions_vgc_2026_reg_m-c",
+   "name": "Pokémon Champions VGC 2026 Reg M-C",
+   "rules": "Somente Pokémon e itens disponibilizados/permitidos no Pokémon Champions e no regulamento ativo.",
+   "species": []
+  },
+  {
+   "id": "pokémon_champions_ou",
+   "name": "Pokémon Champions OU",
+   "rules": "Segue a lista própria de Pokémon permitidos no formato Champions OU; não aplicar automaticamente tiers de Scarlet/Violet.",
+   "species": []
+  }
+ ],
+ "wildDefault": [
+  "pidgey",
+  "rattata",
+  "caterpie",
+  "weedle",
+  "oddish",
+  "bellsprout",
+  "paras",
+  "venonat",
+  "meowth",
+  "psyduck",
+  "poliwag",
+  "growlithe",
+  "ponyta",
+  "tauros",
+  "eevee",
+  "hoppip",
+  "sunkern",
+  "wooper",
+  "mareep",
+  "marill",
+  "aipom",
+  "zigzagoon",
+  "taillow",
+  "wurmple",
+  "lotad",
+  "seedot",
+  "shroomish",
+  "roselia",
+  "skitty",
+  "plusle"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "champions",
+  "version": "2.0.0",
+  "name": "Pokémon Champions Hub",
+  "description": "Shopping em cúpula, lojas (itens, TMs, Megas), ranks, temporadas mensais e campo rural de captura para Cobblemon.",
+  "authors": [
+    "Você"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.champions.ChampionsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cobblemon": "*",
+    "mega_showdown": "*"
+  }
+}

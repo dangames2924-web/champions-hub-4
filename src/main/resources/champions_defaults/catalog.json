@@ -1,0 +1,2282 @@
+{
+ "nodes": [
+  {
+   "id": "items",
+   "name": "Loja de Itens",
+   "icon": "cobblemon:life_orb",
+   "children": [
+    {
+     "id": "balls",
+     "name": "Poké Bolas",
+     "icon": "cobblemon:poke_ball",
+     "entries": [
+      {
+       "item": "cobblemon:poke_ball",
+       "cost": 100,
+       "count": 10,
+       "label": "Poké Ball x10"
+      },
+      {
+       "item": "cobblemon:great_ball",
+       "cost": 250,
+       "count": 10,
+       "label": "Great Ball x10"
+      },
+      {
+       "item": "cobblemon:ultra_ball",
+       "cost": 500,
+       "count": 10,
+       "label": "Ultra Ball x10"
+      },
+      {
+       "item": "cobblemon:master_ball",
+       "cost": 3000,
+       "count": 1,
+       "label": "Master Ball"
+      },
+      {
+       "item": "cobblemon:quick_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Quick Ball"
+      },
+      {
+       "item": "cobblemon:dusk_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Dusk Ball"
+      },
+      {
+       "item": "cobblemon:timer_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Timer Ball"
+      },
+      {
+       "item": "cobblemon:net_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Net Ball"
+      },
+      {
+       "item": "cobblemon:nest_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Nest Ball"
+      },
+      {
+       "item": "cobblemon:repeat_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Repeat Ball"
+      },
+      {
+       "item": "cobblemon:luxury_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Luxury Ball"
+      },
+      {
+       "item": "cobblemon:heal_ball",
+       "cost": 300,
+       "count": 5,
+       "label": "Heal Ball"
+      }
+     ]
+    },
+    {
+     "id": "heal",
+     "name": "Cura e Revive",
+     "icon": "cobblemon:potion",
+     "entries": [
+      {
+       "item": "cobblemon:potion",
+       "cost": 100,
+       "count": 5,
+       "label": "Potion x5"
+      },
+      {
+       "item": "cobblemon:super_potion",
+       "cost": 200,
+       "count": 5,
+       "label": "Super Potion x5"
+      },
+      {
+       "item": "cobblemon:hyper_potion",
+       "cost": 350,
+       "count": 5,
+       "label": "Hyper Potion x5"
+      },
+      {
+       "item": "cobblemon:max_potion",
+       "cost": 450,
+       "count": 3,
+       "label": "Max Potion x3"
+      },
+      {
+       "item": "cobblemon:full_restore",
+       "cost": 600,
+       "count": 3,
+       "label": "Full Restore x3"
+      },
+      {
+       "item": "cobblemon:revive",
+       "cost": 500,
+       "count": 3,
+       "label": "Revive x3"
+      },
+      {
+       "item": "cobblemon:max_revive",
+       "cost": 800,
+       "count": 2,
+       "label": "Max Revive x2"
+      },
+      {
+       "item": "cobblemon:full_heal",
+       "cost": 150,
+       "count": 3,
+       "label": "Full Heal"
+      }
+     ]
+    },
+    {
+     "id": "meta",
+     "name": "Itens de Batalha (meta)",
+     "icon": "cobblemon:life_orb",
+     "entries": [
+      {
+       "item": "cobblemon:life_orb",
+       "cost": 800,
+       "count": 1,
+       "label": "Life Orb"
+      },
+      {
+       "item": "cobblemon:leftovers",
+       "cost": 600,
+       "count": 1,
+       "label": "Leftovers"
+      },
+      {
+       "item": "cobblemon:choice_band",
+       "cost": 800,
+       "count": 1,
+       "label": "Choice Band"
+      },
+      {
+       "item": "cobblemon:choice_specs",
+       "cost": 800,
+       "count": 1,
+       "label": "Choice Specs"
+      },
+      {
+       "item": "cobblemon:choice_scarf",
+       "cost": 800,
+       "count": 1,
+       "label": "Choice Scarf"
+      },
+      {
+       "item": "cobblemon:assault_vest",
+       "cost": 700,
+       "count": 1,
+       "label": "Assault Vest"
+      },
+      {
+       "item": "cobblemon:focus_sash",
+       "cost": 500,
+       "count": 1,
+       "label": "Focus Sash"
+      },
+      {
+       "item": "cobblemon:rocky_helmet",
+       "cost": 400,
+       "count": 1,
+       "label": "Rocky Helmet"
+      },
+      {
+       "item": "cobblemon:expert_belt",
+       "cost": 500,
+       "count": 1,
+       "label": "Expert Belt"
+      },
+      {
+       "item": "cobblemon:eviolite",
+       "cost": 500,
+       "count": 1,
+       "label": "Eviolite"
+      },
+      {
+       "item": "cobblemon:weakness_policy",
+       "cost": 600,
+       "count": 1,
+       "label": "Weakness Policy"
+      },
+      {
+       "item": "cobblemon:heavy_duty_boots",
+       "cost": 500,
+       "count": 1,
+       "label": "Heavy Duty Boots"
+      },
+      {
+       "item": "cobblemon:covert_cloak",
+       "cost": 500,
+       "count": 1,
+       "label": "Covert Cloak"
+      },
+      {
+       "item": "cobblemon:clear_amulet",
+       "cost": 500,
+       "count": 1,
+       "label": "Clear Amulet"
+      },
+      {
+       "item": "cobblemon:safety_goggles",
+       "cost": 400,
+       "count": 1,
+       "label": "Safety Goggles"
+      },
+      {
+       "item": "cobblemon:loaded_dice",
+       "cost": 500,
+       "count": 1,
+       "label": "Loaded Dice"
+      },
+      {
+       "item": "cobblemon:mirror_herb",
+       "cost": 400,
+       "count": 1,
+       "label": "Mirror Herb"
+      },
+      {
+       "item": "cobblemon:booster_energy",
+       "cost": 600,
+       "count": 1,
+       "label": "Booster Energy"
+      },
+      {
+       "item": "cobblemon:light_clay",
+       "cost": 400,
+       "count": 1,
+       "label": "Light Clay"
+      },
+      {
+       "item": "cobblemon:shell_bell",
+       "cost": 400,
+       "count": 1,
+       "label": "Shell Bell"
+      },
+      {
+       "item": "cobblemon:black_sludge",
+       "cost": 400,
+       "count": 1,
+       "label": "Black Sludge"
+      },
+      {
+       "item": "cobblemon:flame_orb",
+       "cost": 300,
+       "count": 1,
+       "label": "Flame Orb"
+      },
+      {
+       "item": "cobblemon:toxic_orb",
+       "cost": 300,
+       "count": 1,
+       "label": "Toxic Orb"
+      },
+      {
+       "item": "cobblemon:sticky_barb",
+       "cost": 300,
+       "count": 1,
+       "label": "Sticky Barb"
+      },
+      {
+       "item": "cobblemon:ability_shield",
+       "cost": 500,
+       "count": 1,
+       "label": "Ability Shield"
+      },
+      {
+       "item": "cobblemon:focus_band",
+       "cost": 300,
+       "count": 1,
+       "label": "Focus Band"
+      },
+      {
+       "item": "cobblemon:air_balloon",
+       "cost": 300,
+       "count": 1,
+       "label": "Air Balloon"
+      },
+      {
+       "item": "cobblemon:red_card",
+       "cost": 300,
+       "count": 1,
+       "label": "Red Card"
+      },
+      {
+       "item": "cobblemon:eject_button",
+       "cost": 300,
+       "count": 1,
+       "label": "Eject Button"
+      },
+      {
+       "item": "cobblemon:eject_pack",
+       "cost": 300,
+       "count": 1,
+       "label": "Eject Pack"
+      },
+      {
+       "item": "cobblemon:throat_spray",
+       "cost": 300,
+       "count": 1,
+       "label": "Throat Spray"
+      },
+      {
+       "item": "cobblemon:utility_umbrella",
+       "cost": 300,
+       "count": 1,
+       "label": "Utility Umbrella"
+      },
+      {
+       "item": "cobblemon:protective_pads",
+       "cost": 300,
+       "count": 1,
+       "label": "Protective Pads"
+      },
+      {
+       "item": "cobblemon:punching_glove",
+       "cost": 300,
+       "count": 1,
+       "label": "Punching Glove"
+      },
+      {
+       "item": "cobblemon:blunder_policy",
+       "cost": 300,
+       "count": 1,
+       "label": "Blunder Policy"
+      },
+      {
+       "item": "cobblemon:adrenaline_orb",
+       "cost": 300,
+       "count": 1,
+       "label": "Adrenaline Orb"
+      },
+      {
+       "item": "cobblemon:room_service",
+       "cost": 300,
+       "count": 1,
+       "label": "Room Service"
+      },
+      {
+       "item": "cobblemon:terrain_extender",
+       "cost": 300,
+       "count": 1,
+       "label": "Terrain Extender"
+      },
+      {
+       "item": "cobblemon:quick_claw",
+       "cost": 300,
+       "count": 1,
+       "label": "Quick Claw"
+      },
+      {
+       "item": "cobblemon:kings_rock",
+       "cost": 300,
+       "count": 1,
+       "label": "Kings Rock"
+      },
+      {
+       "item": "cobblemon:razor_claw",
+       "cost": 300,
+       "count": 1,
+       "label": "Razor Claw"
+      },
+      {
+       "item": "cobblemon:razor_fang",
+       "cost": 300,
+       "count": 1,
+       "label": "Razor Fang"
+      },
+      {
+       "item": "cobblemon:big_root",
+       "cost": 300,
+       "count": 1,
+       "label": "Big Root"
+      },
+      {
+       "item": "cobblemon:binding_band",
+       "cost": 300,
+       "count": 1,
+       "label": "Binding Band"
+      },
+      {
+       "item": "cobblemon:grip_claw",
+       "cost": 300,
+       "count": 1,
+       "label": "Grip Claw"
+      },
+      {
+       "item": "cobblemon:float_stone",
+       "cost": 300,
+       "count": 1,
+       "label": "Float Stone"
+      },
+      {
+       "item": "cobblemon:iron_ball",
+       "cost": 300,
+       "count": 1,
+       "label": "Iron Ball"
+      },
+      {
+       "item": "cobblemon:lagging_tail",
+       "cost": 300,
+       "count": 1,
+       "label": "Lagging Tail"
+      },
+      {
+       "item": "cobblemon:ring_target",
+       "cost": 300,
+       "count": 1,
+       "label": "Ring Target"
+      },
+      {
+       "item": "cobblemon:metronome",
+       "cost": 300,
+       "count": 1,
+       "label": "Metronome"
+      },
+      {
+       "item": "cobblemon:absorb_bulb",
+       "cost": 300,
+       "count": 1,
+       "label": "Absorb Bulb"
+      },
+      {
+       "item": "cobblemon:cell_battery",
+       "cost": 300,
+       "count": 1,
+       "label": "Cell Battery"
+      },
+      {
+       "item": "cobblemon:luminous_moss",
+       "cost": 300,
+       "count": 1,
+       "label": "Luminous Moss"
+      },
+      {
+       "item": "cobblemon:snowball",
+       "cost": 300,
+       "count": 1,
+       "label": "Snowball"
+      },
+      {
+       "item": "cobblemon:muscle_band",
+       "cost": 300,
+       "count": 1,
+       "label": "Muscle Band"
+      },
+      {
+       "item": "cobblemon:wise_glasses",
+       "cost": 300,
+       "count": 1,
+       "label": "Wise Glasses"
+      },
+      {
+       "item": "cobblemon:scope_lens",
+       "cost": 300,
+       "count": 1,
+       "label": "Scope Lens"
+      },
+      {
+       "item": "cobblemon:wide_lens",
+       "cost": 300,
+       "count": 1,
+       "label": "Wide Lens"
+      },
+      {
+       "item": "cobblemon:zoom_lens",
+       "cost": 300,
+       "count": 1,
+       "label": "Zoom Lens"
+      },
+      {
+       "item": "cobblemon:heat_rock",
+       "cost": 300,
+       "count": 1,
+       "label": "Heat Rock"
+      },
+      {
+       "item": "cobblemon:damp_rock",
+       "cost": 300,
+       "count": 1,
+       "label": "Damp Rock"
+      },
+      {
+       "item": "cobblemon:smooth_rock",
+       "cost": 300,
+       "count": 1,
+       "label": "Smooth Rock"
+      },
+      {
+       "item": "cobblemon:icy_rock",
+       "cost": 300,
+       "count": 1,
+       "label": "Icy Rock"
+      },
+      {
+       "item": "cobblemon:mental_herb",
+       "cost": 300,
+       "count": 1,
+       "label": "Mental Herb"
+      },
+      {
+       "item": "cobblemon:white_herb",
+       "cost": 300,
+       "count": 1,
+       "label": "White Herb"
+      },
+      {
+       "item": "cobblemon:power_herb",
+       "cost": 300,
+       "count": 1,
+       "label": "Power Herb"
+      },
+      {
+       "item": "cobblemon:charcoal",
+       "cost": 300,
+       "count": 1,
+       "label": "Charcoal"
+      },
+      {
+       "item": "cobblemon:mystic_water",
+       "cost": 300,
+       "count": 1,
+       "label": "Mystic Water"
+      },
+      {
+       "item": "cobblemon:magnet",
+       "cost": 300,
+       "count": 1,
+       "label": "Magnet"
+      },
+      {
+       "item": "cobblemon:miracle_seed",
+       "cost": 300,
+       "count": 1,
+       "label": "Miracle Seed"
+      },
+      {
+       "item": "cobblemon:never_melt_ice",
+       "cost": 300,
+       "count": 1,
+       "label": "Never Melt Ice"
+      },
+      {
+       "item": "cobblemon:black_belt",
+       "cost": 300,
+       "count": 1,
+       "label": "Black Belt"
+      },
+      {
+       "item": "cobblemon:poison_barb",
+       "cost": 300,
+       "count": 1,
+       "label": "Poison Barb"
+      },
+      {
+       "item": "cobblemon:soft_sand",
+       "cost": 300,
+       "count": 1,
+       "label": "Soft Sand"
+      },
+      {
+       "item": "cobblemon:sharp_beak",
+       "cost": 300,
+       "count": 1,
+       "label": "Sharp Beak"
+      },
+      {
+       "item": "cobblemon:twisted_spoon",
+       "cost": 300,
+       "count": 1,
+       "label": "Twisted Spoon"
+      },
+      {
+       "item": "cobblemon:silver_powder",
+       "cost": 300,
+       "count": 1,
+       "label": "Silver Powder"
+      },
+      {
+       "item": "cobblemon:hard_stone",
+       "cost": 300,
+       "count": 1,
+       "label": "Hard Stone"
+      },
+      {
+       "item": "cobblemon:spell_tag",
+       "cost": 300,
+       "count": 1,
+       "label": "Spell Tag"
+      },
+      {
+       "item": "cobblemon:dragon_fang",
+       "cost": 300,
+       "count": 1,
+       "label": "Dragon Fang"
+      },
+      {
+       "item": "cobblemon:black_glasses",
+       "cost": 300,
+       "count": 1,
+       "label": "Black Glasses"
+      },
+      {
+       "item": "cobblemon:metal_coat",
+       "cost": 300,
+       "count": 1,
+       "label": "Metal Coat"
+      },
+      {
+       "item": "cobblemon:silk_scarf",
+       "cost": 300,
+       "count": 1,
+       "label": "Silk Scarf"
+      },
+      {
+       "item": "cobblemon:fairy_feather",
+       "cost": 300,
+       "count": 1,
+       "label": "Fairy Feather"
+      },
+      {
+       "item": "cobblemon:sitrus_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Sitrus Berry"
+      },
+      {
+       "item": "cobblemon:lum_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Lum Berry"
+      },
+      {
+       "item": "cobblemon:leppa_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Leppa Berry"
+      },
+      {
+       "item": "cobblemon:oran_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Oran Berry"
+      },
+      {
+       "item": "cobblemon:occa_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Occa Berry"
+      },
+      {
+       "item": "cobblemon:passho_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Passho Berry"
+      },
+      {
+       "item": "cobblemon:wacan_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Wacan Berry"
+      },
+      {
+       "item": "cobblemon:rindo_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Rindo Berry"
+      },
+      {
+       "item": "cobblemon:yache_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Yache Berry"
+      },
+      {
+       "item": "cobblemon:chople_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Chople Berry"
+      },
+      {
+       "item": "cobblemon:kebia_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Kebia Berry"
+      },
+      {
+       "item": "cobblemon:shuca_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Shuca Berry"
+      },
+      {
+       "item": "cobblemon:coba_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Coba Berry"
+      },
+      {
+       "item": "cobblemon:payapa_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Payapa Berry"
+      },
+      {
+       "item": "cobblemon:tanga_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Tanga Berry"
+      },
+      {
+       "item": "cobblemon:charti_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Charti Berry"
+      },
+      {
+       "item": "cobblemon:kasib_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Kasib Berry"
+      },
+      {
+       "item": "cobblemon:haban_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Haban Berry"
+      },
+      {
+       "item": "cobblemon:colbur_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Colbur Berry"
+      },
+      {
+       "item": "cobblemon:babiri_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Babiri Berry"
+      },
+      {
+       "item": "cobblemon:roseli_berry",
+       "cost": 150,
+       "count": 1,
+       "label": "Roseli Berry"
+      }
+     ]
+    },
+    {
+     "id": "train",
+     "name": "Treino",
+     "icon": "cobblemon:rare_candy",
+     "children": [
+      {
+       "id": "train_items",
+       "name": "Vitaminas, Candies e Habilidades",
+       "icon": "cobblemon:hp_up",
+       "entries": [
+        {
+         "item": "cobblemon:hp_up",
+         "cost": 150,
+         "count": 1,
+         "label": "HP Up"
+        },
+        {
+         "item": "cobblemon:protein",
+         "cost": 150,
+         "count": 1,
+         "label": "Protein"
+        },
+        {
+         "item": "cobblemon:iron",
+         "cost": 150,
+         "count": 1,
+         "label": "Iron"
+        },
+        {
+         "item": "cobblemon:calcium",
+         "cost": 150,
+         "count": 1,
+         "label": "Calcium"
+        },
+        {
+         "item": "cobblemon:zinc",
+         "cost": 150,
+         "count": 1,
+         "label": "Zinc"
+        },
+        {
+         "item": "cobblemon:carbos",
+         "cost": 150,
+         "count": 1,
+         "label": "Carbos"
+        },
+        {
+         "item": "cobblemon:rare_candy",
+         "cost": 400,
+         "count": 5,
+         "label": "Rare Candy x5"
+        },
+        {
+         "item": "cobblemon:exp_candy_xl",
+         "cost": 300,
+         "count": 1,
+         "label": "Exp. Candy XL"
+        },
+        {
+         "item": "cobblemon:pp_up",
+         "cost": 200,
+         "count": 3,
+         "label": "PP Up x3"
+        },
+        {
+         "item": "cobblemon:pp_max",
+         "cost": 400,
+         "count": 1,
+         "label": "PP Max"
+        },
+        {
+         "item": "cobblemon:ability_capsule",
+         "cost": 600,
+         "count": 1,
+         "label": "Ability Capsule"
+        },
+        {
+         "item": "cobblemon:ability_patch",
+         "cost": 1500,
+         "count": 1,
+         "label": "Ability Patch"
+        }
+       ]
+      },
+      {
+       "id": "train_mints",
+       "name": "Mints de Natureza",
+       "icon": "cobblemon:adamant_mint",
+       "entries": [
+        {
+         "item": "cobblemon:adamant_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Adamant Mint"
+        },
+        {
+         "item": "cobblemon:jolly_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Jolly Mint"
+        },
+        {
+         "item": "cobblemon:modest_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Modest Mint"
+        },
+        {
+         "item": "cobblemon:timid_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Timid Mint"
+        },
+        {
+         "item": "cobblemon:bold_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Bold Mint"
+        },
+        {
+         "item": "cobblemon:calm_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Calm Mint"
+        },
+        {
+         "item": "cobblemon:impish_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Impish Mint"
+        },
+        {
+         "item": "cobblemon:careful_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Careful Mint"
+        },
+        {
+         "item": "cobblemon:naive_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Naive Mint"
+        },
+        {
+         "item": "cobblemon:hasty_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Hasty Mint"
+        },
+        {
+         "item": "cobblemon:relaxed_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Relaxed Mint"
+        },
+        {
+         "item": "cobblemon:quiet_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Quiet Mint"
+        },
+        {
+         "item": "cobblemon:brave_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Brave Mint"
+        },
+        {
+         "item": "cobblemon:sassy_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Sassy Mint"
+        },
+        {
+         "item": "cobblemon:lonely_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Lonely Mint"
+        },
+        {
+         "item": "cobblemon:mild_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Mild Mint"
+        },
+        {
+         "item": "cobblemon:rash_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Rash Mint"
+        },
+        {
+         "item": "cobblemon:gentle_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Gentle Mint"
+        },
+        {
+         "item": "cobblemon:lax_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Lax Mint"
+        },
+        {
+         "item": "cobblemon:serious_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Serious Mint"
+        },
+        {
+         "item": "cobblemon:hardy_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Hardy Mint"
+        },
+        {
+         "item": "cobblemon:docile_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Docile Mint"
+        },
+        {
+         "item": "cobblemon:bashful_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Bashful Mint"
+        },
+        {
+         "item": "cobblemon:quirky_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Quirky Mint"
+        },
+        {
+         "item": "cobblemon:naughty_mint",
+         "cost": 250,
+         "count": 1,
+         "label": "Naughty Mint"
+        }
+       ]
+      },
+      {
+       "id": "train_nature",
+       "name": "Mudar natureza (slot 1)",
+       "icon": "minecraft:nether_star",
+       "entries": [
+        {
+         "cmd": "pokemonedit 1 nature=adamant",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Adamant (Pokémon do slot 1)"
+        },
+        {
+         "cmd": "pokemonedit 1 nature=jolly",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Jolly (Pokémon do slot 1)"
+        },
+        {
+         "cmd": "pokemonedit 1 nature=modest",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Modest (Pokémon do slot 1)"
+        },
+        {
+         "cmd": "pokemonedit 1 nature=timid",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Timid (Pokémon do slot 1)"
+        },
+        {
+         "cmd": "pokemonedit 1 nature=bold",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Bold (Pokémon do slot 1)"
+        },
+        {
+         "cmd": "pokemonedit 1 nature=calm",
+         "asPlayer": true,
+         "cost": 300,
+         "count": 1,
+         "label": "Natureza Calm (Pokémon do slot 1)"
+        }
+       ]
+      },
+      {
+       "id": "train_level",
+       "name": "Ajustar para Nv.50",
+       "icon": "minecraft:experience_bottle",
+       "entries": [
+        {
+         "cmd": "pokemonedit 1 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 1 → Nível 50 (grátis)"
+        },
+        {
+         "cmd": "pokemonedit 2 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 2 → Nível 50 (grátis)"
+        },
+        {
+         "cmd": "pokemonedit 3 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 3 → Nível 50 (grátis)"
+        },
+        {
+         "cmd": "pokemonedit 4 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 4 → Nível 50 (grátis)"
+        },
+        {
+         "cmd": "pokemonedit 5 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 5 → Nível 50 (grátis)"
+        },
+        {
+         "cmd": "pokemonedit 6 level=50",
+         "asPlayer": true,
+         "cost": 0,
+         "count": 1,
+         "label": "Slot 6 → Nível 50 (grátis)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tm",
+   "name": "Loja de TMs",
+   "icon": "cobblemon:technical_machine",
+   "children": [
+    {
+     "id": "tm_normal",
+     "name": "Tipo Normal",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm facade {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Facade"
+      },
+      {
+       "cmd": "givetm hypervoice {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Hyper Voice"
+      },
+      {
+       "cmd": "givetm bodyslam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Body Slam"
+      },
+      {
+       "cmd": "givetm protect {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Protect"
+      },
+      {
+       "cmd": "givetm substitute {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Substitute"
+      },
+      {
+       "cmd": "givetm swordsdance {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Swords Dance"
+      },
+      {
+       "cmd": "givetm rest {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Rest"
+      },
+      {
+       "cmd": "givetm doubleedge {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Double-Edge"
+      },
+      {
+       "cmd": "givetm helpinghand {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Helping Hand"
+      },
+      {
+       "cmd": "givetm recover {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Recover"
+      }
+     ]
+    },
+    {
+     "id": "tm_fire",
+     "name": "Tipo Fire",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm flamethrower {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Flamethrower"
+      },
+      {
+       "cmd": "givetm fireblast {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Fire Blast"
+      },
+      {
+       "cmd": "givetm heatwave {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Heat Wave"
+      },
+      {
+       "cmd": "givetm overheat {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Overheat"
+      },
+      {
+       "cmd": "givetm willowisp {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Will-O-Wisp"
+      },
+      {
+       "cmd": "givetm flareblitz {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Flare Blitz"
+      },
+      {
+       "cmd": "givetm firepunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Fire Punch"
+      },
+      {
+       "cmd": "givetm sunnyday {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sunny Day"
+      },
+      {
+       "cmd": "givetm lavaplume {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Lava Plume"
+      }
+     ]
+    },
+    {
+     "id": "tm_water",
+     "name": "Tipo Water",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm surf {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Surf"
+      },
+      {
+       "cmd": "givetm hydropump {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Hydro Pump"
+      },
+      {
+       "cmd": "givetm scald {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Scald"
+      },
+      {
+       "cmd": "givetm waterfall {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Waterfall"
+      },
+      {
+       "cmd": "givetm aquajet {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Aqua Jet"
+      },
+      {
+       "cmd": "givetm raindance {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Rain Dance"
+      },
+      {
+       "cmd": "givetm liquidation {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Liquidation"
+      },
+      {
+       "cmd": "givetm muddywater {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Muddy Water"
+      },
+      {
+       "cmd": "givetm aquatail {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Aqua Tail"
+      }
+     ]
+    },
+    {
+     "id": "tm_grass",
+     "name": "Tipo Grass",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm energyball {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Energy Ball"
+      },
+      {
+       "cmd": "givetm gigadrain {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Giga Drain"
+      },
+      {
+       "cmd": "givetm leafstorm {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Leaf Storm"
+      },
+      {
+       "cmd": "givetm woodhammer {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Wood Hammer"
+      },
+      {
+       "cmd": "givetm seedbomb {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Seed Bomb"
+      },
+      {
+       "cmd": "givetm grassknot {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Grass Knot"
+      },
+      {
+       "cmd": "givetm leechseed {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Leech Seed"
+      },
+      {
+       "cmd": "givetm spore {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Spore"
+      },
+      {
+       "cmd": "givetm solarbeam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Solar Beam"
+      },
+      {
+       "cmd": "givetm grassyglide {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Grassy Glide"
+      }
+     ]
+    },
+    {
+     "id": "tm_electric",
+     "name": "Tipo Electric",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm thunderbolt {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Thunderbolt"
+      },
+      {
+       "cmd": "givetm thunder {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Thunder"
+      },
+      {
+       "cmd": "givetm voltswitch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Volt Switch"
+      },
+      {
+       "cmd": "givetm wildcharge {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Wild Charge"
+      },
+      {
+       "cmd": "givetm thunderwave {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Thunder Wave"
+      },
+      {
+       "cmd": "givetm discharge {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Discharge"
+      },
+      {
+       "cmd": "givetm electroweb {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Electroweb"
+      },
+      {
+       "cmd": "givetm eerieimpulse {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Eerie Impulse"
+      },
+      {
+       "cmd": "givetm chargebeam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Charge Beam"
+      },
+      {
+       "cmd": "givetm electricterrain {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Electric Terrain"
+      }
+     ]
+    },
+    {
+     "id": "tm_ice",
+     "name": "Tipo Ice",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm icebeam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Ice Beam"
+      },
+      {
+       "cmd": "givetm blizzard {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Blizzard"
+      },
+      {
+       "cmd": "givetm icepunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Ice Punch"
+      },
+      {
+       "cmd": "givetm iciclecrash {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Icicle Crash"
+      },
+      {
+       "cmd": "givetm iceshard {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Ice Shard"
+      },
+      {
+       "cmd": "givetm auroraveil {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Aurora Veil"
+      },
+      {
+       "cmd": "givetm snowscape {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Snowscape"
+      },
+      {
+       "cmd": "givetm freezedry {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Freeze-Dry"
+      },
+      {
+       "cmd": "givetm avalanche {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Avalanche"
+      }
+     ]
+    },
+    {
+     "id": "tm_fighting",
+     "name": "Tipo Fighting",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm closecombat {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Close Combat"
+      },
+      {
+       "cmd": "givetm aurasphere {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Aura Sphere"
+      },
+      {
+       "cmd": "givetm drainpunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Drain Punch"
+      },
+      {
+       "cmd": "givetm brickbreak {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Brick Break"
+      },
+      {
+       "cmd": "givetm focusblast {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Focus Blast"
+      },
+      {
+       "cmd": "givetm superpower {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Superpower"
+      },
+      {
+       "cmd": "givetm machpunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Mach Punch"
+      },
+      {
+       "cmd": "givetm bulkup {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Bulk Up"
+      },
+      {
+       "cmd": "givetm lowkick {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Low Kick"
+      },
+      {
+       "cmd": "givetm bodypress {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Body Press"
+      }
+     ]
+    },
+    {
+     "id": "tm_poison",
+     "name": "Tipo Poison",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm sludgebomb {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sludge Bomb"
+      },
+      {
+       "cmd": "givetm sludgewave {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sludge Wave"
+      },
+      {
+       "cmd": "givetm gunkshot {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Gunk Shot"
+      },
+      {
+       "cmd": "givetm toxic {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Toxic"
+      },
+      {
+       "cmd": "givetm poisonjab {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Poison Jab"
+      },
+      {
+       "cmd": "givetm toxicspikes {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Toxic Spikes"
+      },
+      {
+       "cmd": "givetm venoshock {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Venoshock"
+      },
+      {
+       "cmd": "givetm acidspray {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Acid Spray"
+      },
+      {
+       "cmd": "givetm crosspoison {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Cross Poison"
+      }
+     ]
+    },
+    {
+     "id": "tm_ground",
+     "name": "Tipo Ground",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm earthquake {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Earthquake"
+      },
+      {
+       "cmd": "givetm earthpower {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Earth Power"
+      },
+      {
+       "cmd": "givetm highhorsepower {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM High Horsepower"
+      },
+      {
+       "cmd": "givetm drillrun {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Drill Run"
+      },
+      {
+       "cmd": "givetm stompingtantrum {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Stomping Tantrum"
+      },
+      {
+       "cmd": "givetm bulldoze {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Bulldoze"
+      },
+      {
+       "cmd": "givetm scorchingsands {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Scorching Sands"
+      },
+      {
+       "cmd": "givetm mudslap {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Mud-Slap"
+      },
+      {
+       "cmd": "givetm spikes {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Spikes"
+      },
+      {
+       "cmd": "givetm sandtomb {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sand Tomb"
+      }
+     ]
+    },
+    {
+     "id": "tm_flying",
+     "name": "Tipo Flying",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm hurricane {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Hurricane"
+      },
+      {
+       "cmd": "givetm bravebird {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Brave Bird"
+      },
+      {
+       "cmd": "givetm airslash {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Air Slash"
+      },
+      {
+       "cmd": "givetm acrobatics {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Acrobatics"
+      },
+      {
+       "cmd": "givetm tailwind {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Tailwind"
+      },
+      {
+       "cmd": "givetm roost {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Roost"
+      },
+      {
+       "cmd": "givetm dualwingbeat {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dual Wingbeat"
+      },
+      {
+       "cmd": "givetm aerialace {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Aerial Ace"
+      },
+      {
+       "cmd": "givetm fly {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Fly"
+      },
+      {
+       "cmd": "givetm defog {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Defog"
+      }
+     ]
+    },
+    {
+     "id": "tm_psychic",
+     "name": "Tipo Psychic",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm psychic {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Psychic"
+      },
+      {
+       "cmd": "givetm psyshock {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Psyshock"
+      },
+      {
+       "cmd": "givetm calmmind {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Calm Mind"
+      },
+      {
+       "cmd": "givetm trickroom {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Trick Room"
+      },
+      {
+       "cmd": "givetm zenheadbutt {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Zen Headbutt"
+      },
+      {
+       "cmd": "givetm expandingforce {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Expanding Force"
+      },
+      {
+       "cmd": "givetm psychicnoise {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Psychic Noise"
+      },
+      {
+       "cmd": "givetm reflect {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Reflect"
+      },
+      {
+       "cmd": "givetm lightscreen {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Light Screen"
+      },
+      {
+       "cmd": "givetm psychicterrain {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Psychic Terrain"
+      }
+     ]
+    },
+    {
+     "id": "tm_bug",
+     "name": "Tipo Bug",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm uturn {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM U-turn"
+      },
+      {
+       "cmd": "givetm bugbuzz {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Bug Buzz"
+      },
+      {
+       "cmd": "givetm xscissor {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM X-Scissor"
+      },
+      {
+       "cmd": "givetm leechlife {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Leech Life"
+      },
+      {
+       "cmd": "givetm signalbeam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Signal Beam"
+      },
+      {
+       "cmd": "givetm pollenpuff {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Pollen Puff"
+      },
+      {
+       "cmd": "givetm lunge {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Lunge"
+      },
+      {
+       "cmd": "givetm stickyweb {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sticky Web"
+      },
+      {
+       "cmd": "givetm skittersmack {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Skitter Smack"
+      }
+     ]
+    },
+    {
+     "id": "tm_rock",
+     "name": "Tipo Rock",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm stoneedge {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Stone Edge"
+      },
+      {
+       "cmd": "givetm rockslide {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Rock Slide"
+      },
+      {
+       "cmd": "givetm powergem {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Power Gem"
+      },
+      {
+       "cmd": "givetm rockblast {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Rock Blast"
+      },
+      {
+       "cmd": "givetm rockpolish {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Rock Polish"
+      },
+      {
+       "cmd": "givetm stealthrock {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Stealth Rock"
+      },
+      {
+       "cmd": "givetm sandstorm {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sandstorm"
+      },
+      {
+       "cmd": "givetm accelerock {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Accelerock"
+      },
+      {
+       "cmd": "givetm smackdown {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Smack Down"
+      },
+      {
+       "cmd": "givetm ancientpower {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Ancient Power"
+      }
+     ]
+    },
+    {
+     "id": "tm_ghost",
+     "name": "Tipo Ghost",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm shadowball {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Shadow Ball"
+      },
+      {
+       "cmd": "givetm shadowclaw {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Shadow Claw"
+      },
+      {
+       "cmd": "givetm poltergeist {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Poltergeist"
+      },
+      {
+       "cmd": "givetm hex {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Hex"
+      },
+      {
+       "cmd": "givetm shadowsneak {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Shadow Sneak"
+      },
+      {
+       "cmd": "givetm destinybond {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Destiny Bond"
+      },
+      {
+       "cmd": "givetm phantomforce {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Phantom Force"
+      },
+      {
+       "cmd": "givetm confuseray {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Confuse Ray"
+      },
+      {
+       "cmd": "givetm nightshade {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Night Shade"
+      }
+     ]
+    },
+    {
+     "id": "tm_dragon",
+     "name": "Tipo Dragon",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm dracometeor {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Draco Meteor"
+      },
+      {
+       "cmd": "givetm dragonpulse {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dragon Pulse"
+      },
+      {
+       "cmd": "givetm outrage {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Outrage"
+      },
+      {
+       "cmd": "givetm dragonclaw {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dragon Claw"
+      },
+      {
+       "cmd": "givetm dragondance {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dragon Dance"
+      },
+      {
+       "cmd": "givetm dragontail {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dragon Tail"
+      },
+      {
+       "cmd": "givetm scaleshot {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Scale Shot"
+      },
+      {
+       "cmd": "givetm dragonrush {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dragon Rush"
+      },
+      {
+       "cmd": "givetm twister {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Twister"
+      }
+     ]
+    },
+    {
+     "id": "tm_dark",
+     "name": "Tipo Dark",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm darkpulse {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dark Pulse"
+      },
+      {
+       "cmd": "givetm knockoff {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Knock Off"
+      },
+      {
+       "cmd": "givetm suckerpunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Sucker Punch"
+      },
+      {
+       "cmd": "givetm crunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Crunch"
+      },
+      {
+       "cmd": "givetm foulplay {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Foul Play"
+      },
+      {
+       "cmd": "givetm taunt {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Taunt"
+      },
+      {
+       "cmd": "givetm partingshot {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Parting Shot"
+      },
+      {
+       "cmd": "givetm nastyplot {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Nasty Plot"
+      },
+      {
+       "cmd": "givetm snarl {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Snarl"
+      },
+      {
+       "cmd": "givetm throatchop {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Throat Chop"
+      }
+     ]
+    },
+    {
+     "id": "tm_steel",
+     "name": "Tipo Steel",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm flashcannon {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Flash Cannon"
+      },
+      {
+       "cmd": "givetm ironhead {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Iron Head"
+      },
+      {
+       "cmd": "givetm bulletpunch {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Bullet Punch"
+      },
+      {
+       "cmd": "givetm meteormash {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Meteor Mash"
+      },
+      {
+       "cmd": "givetm irondefense {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Iron Defense"
+      },
+      {
+       "cmd": "givetm gyroball {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Gyro Ball"
+      },
+      {
+       "cmd": "givetm steelbeam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Steel Beam"
+      },
+      {
+       "cmd": "givetm heavyslam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Heavy Slam"
+      },
+      {
+       "cmd": "givetm autotomize {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Autotomize"
+      }
+     ]
+    },
+    {
+     "id": "tm_fairy",
+     "name": "Tipo Fairy",
+     "icon": "cobblemon:technical_machine",
+     "entries": [
+      {
+       "cmd": "givetm moonblast {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Moonblast"
+      },
+      {
+       "cmd": "givetm playrough {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Play Rough"
+      },
+      {
+       "cmd": "givetm dazzlinggleam {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Dazzling Gleam"
+      },
+      {
+       "cmd": "givetm drainingkiss {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Draining Kiss"
+      },
+      {
+       "cmd": "givetm mistyterrain {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Misty Terrain"
+      },
+      {
+       "cmd": "givetm charm {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Charm"
+      },
+      {
+       "cmd": "givetm alluringvoice {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Alluring Voice"
+      },
+      {
+       "cmd": "givetm babydolleyes {player}",
+       "cost": 250,
+       "count": 1,
+       "label": "TM Baby-Doll Eyes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mega",
+   "name": "Loja de Megas",
+   "icon": "mega_showdown:keystone",
+   "dynamic": "mega_showdown"
+  }
+ ]
+}
